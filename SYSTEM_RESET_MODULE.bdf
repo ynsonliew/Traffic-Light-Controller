@@ -1,0 +1,157 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+*/
+(header "graphic" (version "1.4"))
+(pin
+	(input)
+	(rect 72 96 88 272)
+	(text "INPUT" (rect 6 133 16 161)(font "Arial" (font_size 6))(vertical))
+	(text "TIMER_DONE" (rect 4 5 16 75)(font "Arial" )(vertical))
+	(pt 8 176)
+	(drawing
+		(line (pt 4 92)(pt 4 117))
+		(line (pt 12 92)(pt 12 117))
+		(line (pt 8 121)(pt 8 176))
+		(line (pt 4 92)(pt 12 92))
+		(line (pt 12 117)(pt 8 121))
+		(line (pt 4 117)(pt 8 121))
+	)
+	(rotate270)
+	(text "VCC" (rect -1 136 9 156)(font "Arial" (font_size 6))(vertical))
+)
+(pin
+	(input)
+	(rect 96 64 112 272)
+	(text "INPUT" (rect 6 165 16 193)(font "Arial" (font_size 6))(vertical))
+	(text "EMERGENCY_INPUT" (rect 4 5 16 114)(font "Arial" )(vertical))
+	(pt 8 208)
+	(drawing
+		(line (pt 4 124)(pt 4 149))
+		(line (pt 12 124)(pt 12 149))
+		(line (pt 8 153)(pt 8 208))
+		(line (pt 4 124)(pt 12 124))
+		(line (pt 12 149)(pt 8 153))
+		(line (pt 4 149)(pt 8 153))
+	)
+	(rotate270)
+	(text "VCC" (rect -1 168 9 188)(font "Arial" (font_size 6))(vertical))
+)
+(pin
+	(input)
+	(rect 120 88 136 272)
+	(text "INPUT" (rect 6 141 16 169)(font "Arial" (font_size 6))(vertical))
+	(text "SYSTEM_RESET" (rect 4 5 16 89)(font "Arial" )(vertical))
+	(pt 8 184)
+	(drawing
+		(line (pt 4 100)(pt 4 125))
+		(line (pt 12 100)(pt 12 125))
+		(line (pt 8 129)(pt 8 184))
+		(line (pt 4 100)(pt 12 100))
+		(line (pt 12 125)(pt 8 129))
+		(line (pt 4 125)(pt 8 129))
+	)
+	(rotate270)
+	(text "VCC" (rect -1 144 9 164)(font "Arial" (font_size 6))(vertical))
+)
+(pin
+	(output)
+	(rect 328 344 504 360)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "TIMER_RESET" (rect 90 0 164 12)(font "Arial" ))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8))
+		(line (pt 52 4)(pt 78 4))
+		(line (pt 52 12)(pt 78 12))
+		(line (pt 52 12)(pt 52 4))
+		(line (pt 78 4)(pt 82 8))
+		(line (pt 82 8)(pt 78 12))
+		(line (pt 78 12)(pt 82 8))
+	)
+)
+(symbol
+	(rect 192 328 256 376)
+	(text "OR3" (rect 1 0 19 10)(font "Arial" (font_size 6)))
+	(text "inst" (rect 3 37 23 51)(font "Arial" (font_size 8)))
+	(port
+		(pt 0 24)
+		(input)
+		(text "IN2" (rect 2 15 19 27)(font "Courier New" (bold))(invisible))
+		(text "IN2" (rect 2 15 19 27)(font "Courier New" (bold))(invisible))
+		(line (pt 0 24)(pt 18 24))
+	)
+	(port
+		(pt 0 32)
+		(input)
+		(text "IN3" (rect 2 24 19 36)(font "Courier New" (bold))(invisible))
+		(text "IN3" (rect 2 24 19 36)(font "Courier New" (bold))(invisible))
+		(line (pt 0 32)(pt 16 32))
+	)
+	(port
+		(pt 0 16)
+		(input)
+		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
+		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
+		(line (pt 0 16)(pt 16 16))
+	)
+	(port
+		(pt 64 24)
+		(output)
+		(text "OUT" (rect 47 15 64 27)(font "Courier New" (bold))(invisible))
+		(text "OUT" (rect 47 15 64 27)(font "Courier New" (bold))(invisible))
+		(line (pt 49 24)(pt 64 24))
+	)
+	(drawing
+		(line (pt 14 13)(pt 25 13))
+		(line (pt 14 36)(pt 25 36))
+		(arc (pt 7 29)(pt 7 19)(rect -14 8 19 41))
+		(arc (pt 49 24)(pt 25 13)(rect -6 13 57 76))
+		(arc (pt 25 35)(pt 49 24)(rect -6 -27 57 36))
+	)
+)
+(connector
+	(pt 192 344)
+	(pt 128 344)
+)
+(connector
+	(pt 192 360)
+	(pt 80 360)
+)
+(connector
+	(pt 192 352)
+	(pt 104 352)
+)
+(connector
+	(pt 80 272)
+	(pt 80 360)
+)
+(connector
+	(pt 104 272)
+	(pt 104 352)
+)
+(connector
+	(pt 256 352)
+	(pt 328 352)
+)
+(connector
+	(pt 128 272)
+	(pt 128 344)
+)
+(text "SYSTEM_RESET_MODULE" (rect 32 16 183 30)(font "Arial" (font_size 8)))
